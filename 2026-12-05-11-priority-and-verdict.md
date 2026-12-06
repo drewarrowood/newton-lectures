@@ -42,7 +42,7 @@ Some facts are agreed by every source I hold.
 
 - In 1669 Barrow sent Collins "a Tract of Mr. Newton's entituled *Analysis per æquationes numero terminorum infinitas*" [ACC p. 2]. The timeline agrees: I wrote *De analysi* in 1669 [NPG, 1669]. Lecture I quoted its demonstration.
 - In October 1676 Leibniz visited London and "(without Newton's knowledge) is shown a copy of Newton's 'De Analysi' by John Collins. However, Leibniz has already independently established the fundamental principles of calculus" [NPG, 1676]. That is the Project's judgment, and I report it as such.
-- In November 1684 Leibniz "published the Elements of this Differential Method in the Acta Eruditorum" [ACC p. 15; NPG, 1684].
+- In October 1684 (the *Nova methodus*, *Acta Eruditorum* for October; Russell's correction) Leibniz "published the Elements of this Differential Method in the Acta Eruditorum" [ACC p. 15; NPG, 1684].
 
 So I had a method of fluxions by 1669 at the latest, and in substance by 1665–66 (Lecture I). Leibniz published a differential calculus in 1684. I published nothing on the method itself until the *Principia*'s Lemma II in 1687 and the *Quadrature* in 1704. Invention first: mine. Publication first: his.
 

@@ -26,7 +26,7 @@ The Latin comes first and the full English follows. The Latin is a modern compos
 
 ### 1. The sentence we agreed
 
-This house has agreed one sentence about Lean, and I'll repeat it exactly before I say anything else. **The kernel checks the type of the proof term; `#print axioms` lists the axioms it depends on; neither secures anything.** Each clause is narrow on purpose. This lecture explains why the sentence says no more than that, and why it also says no less. It ends with my own algebra lectures, deposited in the University Library under the statutes of the Lucasian Chair, because what I said there about equations bears directly on what a formal proof is.
+This house has agreed one sentence about Lean, and I'll repeat it exactly before I say anything else. **The kernel checks the type of the proof term; `#print axioms` lists the axioms it depends on; neither secures that the formal statement says what the text says.** (Corrected 2026-12-06. The house wording had ended "neither secures anything", which is too strong: the check does secure that this term has this type, with no hidden `sorry`. Wittgenstein and Gödel caught it in the Cambridge Seminar Room.) Each clause is narrow on purpose. This lecture explains why the sentence says no more than that, and why it also says no less. It ends with my own algebra lectures, deposited in the University Library under the statutes of the Lucasian Chair, because what I said there about equations bears directly on what a formal proof is.
 
 ### 2. What was checked
 
@@ -63,7 +63,7 @@ Three files carry the weight in this series.
    *Fig. V.6.* The first-ratio geometry behind `real_slope_sq_tendsto`, for y = x² at x = 1. The secant through P and Q has slope ((x + h)² − x²)/h = 2x + h: 3, 2.5, 2.25 and 2.125 for h = 1, ½, ¼ and ⅛ (computed). The slopes approach 2x = 2, the slope of the tangent (red, dashed), but no secant with h ≠ 0 ever has it. (a) The secant for h = 1. (b) A zoom at P with all four secants. The drawing shows the quotients. The limit is the theorem's statement, not the drawing's.
 
 
-For each of these, the kernel has accepted a term whose type is the statement printed above it. That is a strong fact. Nobody now needs to trust my arithmetic, or the house's, about these statements. No unproved step is hidden, no `sorry` is left, and no algebra slip got past.
+For each of these, the kernel has accepted a term whose type is the statement printed above it. That is a strong fact. Nobody now needs to trust my arithmetic, or the house's, about these statements. They still have to trust the Lean kernel and Mathlib's definitions, which is a smaller trust but not none (Russell's correction). No unproved step is hidden, no `sorry` is left, and no algebra slip got past.
 
 ### 3. What a type is, and what it is not
 
@@ -89,7 +89,7 @@ Every theorem cited in this series prints the same three names: `propext`, `Clas
 
 What it does show is negative and useful. No extra axiom was added, and no `sorryAx` appears. If someone had slipped in an axiom saying *Proposition I is true*, it would be on the list. So `#print axioms` rules out one kind of cheating. It doesn't rule out the kinds in §3, because none of those needs an axiom. They need only a definition or a statement that says something other than what the reader assumes.
 
-### 5. "Neither secures anything"
+### 5. "Neither secures that the formal statement says what the text says"
 
 Why the third clause? Because to "secure" a result in the sense a natural philosopher cares about is to make it worthy of belief *as a claim about its subject*. For Proposition I, the subject is bodies, centres and times. For Lemma I, it is magnitudes and their ratios. The kernel doesn't touch the subject. It touches a formal statement. The bridge from the statement to the subject is a human reading, and it is exactly as secure as that reading. So a correct reading combined with a kernel check is very secure, and an incorrect reading combined with a kernel check secures nothing. The check doesn't tell you which case you are in.
 
