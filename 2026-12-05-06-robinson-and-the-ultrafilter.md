@@ -100,5 +100,5 @@ In the sense that matters to my two-part position, no. My first part was that th
 - It doesn't quote Robinson or Gödel. Their texts were not re-fetched for this series, and everything attributed to them here is a paraphrase of the house's earlier quotations, marked as such.
 - It doesn't show that neither disjunct of `parityBit_zero_or_one` is provable. That remains the house's unverified belief.
 - It doesn't show how much choice the hyperreals need in general. The ZF facts in the house's dialogue came from secondary sources and are not repeated here. `#print axioms` can't settle them (Lecture V).
-- It doesn't develop the transfer principle, internal set theory, or any other version of non-standard analysis. Mathlib has no transfer principle, and nothing here supplies one.
+- It doesn't develop the transfer principle, internal set theory, or any other version of non-standard analysis. Mathlib has Łoś's theorem for ultraproducts (`FirstOrder.Language.Ultraproduct.sentence_realize`, in `Mathlib/ModelTheory/Ultraproducts.lean`), but not a transfer principle specific to its hyperreals, which is still a TODO in `Hyperreal.lean`. Nothing here supplies one. (Narrowed 2026-12-06; von Neumann's erratum.)
 - It doesn't claim that my angles of contact *are* hyperreal orders. It claims only that the two rankings agree where both apply.
