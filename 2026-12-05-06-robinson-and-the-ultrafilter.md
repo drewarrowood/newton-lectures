@@ -45,6 +45,10 @@ theorem hyperreal_not_archimedean : ¬ Archimedean ℝ*
 
 [NLI, lines 72 and 96]
 
+![Fig. VI.1. Angles of contact of a circle and of curves with subtense proportional to AD cubed and AD to the fourth.](figures/lecture06-fig1.svg)
+
+*Fig. VI.1.* The angles of contact again (the drawing of Fig. II.3). All three curves touch the tangent at A. The subtense on the circle is proportional to AD² for small AD, and on the two other curves to AD³ and AD⁴. The ratio of the cubic subtense to the circle's at AD = 0.8, 0.4, 0.2 and 0.1 is 0.64, 0.38, 0.20 and 0.10 (computed): a ratio that vanishes as AD does, which is what ranks one way of vanishing infinitely below another. No single angle is given a size.
+
 Compare the two carefully. When I say an angle of contact is "infinitely less" than a circle's, my meaning is that the ratio of the subtenses vanishes as the points approach: *AD*³ is to *AD*² as *AD* is to 1, which becomes less than any given ratio. That is a statement about how two vanishing quantities behave *together*. No single angle of contact is given a size. In Robinson's field ε² is a fixed number, and "infinitely less than ε" is the fixed fact that no multiple *n*ε² reaches ε. The ranking is the same, but the ontology is different. Mine is a ranking of *ways of vanishing*. His is a ranking of *quantities*. What his buys is that one can add, multiply and divide them as numbers. What mine buys is that no such numbers have to exist.
 
 ### 5. The first part: what the field costs

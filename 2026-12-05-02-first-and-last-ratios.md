@@ -38,7 +38,15 @@ Lemma I is the frame. The first lemma in which I actually compute with "any give
 
 This is a real argument, and a later reader will recognise it. The difference between the upper and lower sums telescopes into one rectangle, with the base of one strip and the whole height *Aa*. The rectangle can be made smaller than any given area. So the inscribed and circumscribed figures, and the curve's figure squeezed between them, have the same limit. The work is done by a finite rectangle that is "minus quovis dato", less than any given one, and by the squeeze between two figures. "Infinitely small" never appears as a quantity, only as the instruction to keep dividing.
 
+![Fig. II.1. Lemma II: inscribed and circumscribed parallelograms, and their differences slid into one column.](figures/lecture02-fig1.svg)
+
+*Fig. II.1.* Lemma II. (a) A curve with inscribed parallelograms (blue) and circumscribed parallelograms (blue and red together) on equal bases. The red differences, one on each base, are what separates the two figures. (b) Slide the five differences into one column: its base is a single base AB and its height is the total rise R = 3.62 (computed), so its area is 1.00 × 3.62. (c) With twenty bases the same column is 0.25 × 3.62 = 0.90. As the base is diminished the rectangle goes below any given area, and so, by Lemma I, the inscribed, circumscribed and curvilinear figures end equal. The letters and the curve are the drawing's own. The printed figure of the 1687 *Principia* was not held, so this is drawn from the words of the proof.
+
 Lemma III drops the requirement that the bases be equal. Its proof takes the widest strip *AF*: the rectangle on it is larger than the difference of the two figures, and when *AF* is diminished in infinitum the rectangle becomes "minus … quam datum quodvis rectangulum" [P1687, Lemma III, pp. 27–28]. That is the mesh condition of the later Riemann integral, stated in 1687 in my words.
+
+![Fig. II.2. Lemma III: unequal bases; the differences fit in the rectangle on the widest base.](figures/lecture02-fig2.svg)
+
+*Fig. II.2.* Lemma III: bases not equal. (a) Inscribed and circumscribed parallelograms on five unequal bases, with the widest base (BC) darkest. (b) Each difference is a rectangle on its own base. Slid into one column they all fit inside one rectangle whose base is the widest base and whose height is the total rise: they total 4.01, against 1.50 × 3.62 = 5.43 (computed). So diminishing the widest base in infinitum drives the sum below any given area. The letters and the curve are the drawing's own.
 
 ### 4. The Scholium: what I said "ultimate ratio" means
 
@@ -105,9 +113,17 @@ theorem real_slope_sq_tendsto (x : ℝ) :
 
 (Copied from `Infinitesimals.lean` in drewarrowood/newton-leibniz-infinitesimals, which compiled with no `sorry`.) The filter `𝓝[≠] 0` is the instruction "never at *h* = 0": the quotient is only ever computed with a finite, nonzero *h*, and nothing is supposed to vanish while it is being divided by. `Tendsto … (𝓝 (2 * x))` is "nearer than by any given difference". That is the Scholium's third move, and it doesn't need the second. The machine checks that this proof term has the stated type. It doesn't check that "the limit of the quotient" is what I meant by "ultimate ratio". That identification is a reading of my text, and the reader may weigh it.
 
+![Fig. II.4. Secants of y = x squared at x = 1 approaching the tangent.](figures/lecture02-fig4.svg)
+
+*Fig. II.4.* The quotient that the house checked, for *y* = *x*² at *x* = 1: the secant slope is 2*x* + *h* = 3, 2.5, 2.25 and 2.125 for *h* = 1, ½, ¼ and ⅛ (computed), approaching the tangent's slope 2*x* = 2 without any secant with *h* ≠ 0 reaching it. (a) The secant for *h* = 1. (b) A zoom at P.
+
 ### 7. Nature's own infinite orders
 
 One more passage from Section I belongs here, because it shows I was not afraid of infinitely small *orders* even while I refused infinitely small *quantities*. After Lemma XI I noted that the angle of contact between a curve and its tangent can be made infinitely less than a circle's, by taking the subtense as *AD*³, *AD*⁴ and so on, and that between any two such angles a new series can be interposed "proceeding both ways in infinitum": "Nor is nature confin'd to any bounds" [M1729, Scholium to Lemma XI, p. 54]. These are magnitudes of which no finite multiple of one reaches the other. That is non-Archimedean comparison, and I wrote it down. What I did not do was make such angles into numbers that you can add and divide. Lecture VI comes back to this.
+
+![Fig. II.3. Angles of contact: circle, and curves with subtense proportional to AD cubed and AD to the fourth.](figures/lecture02-fig3.svg)
+
+*Fig. II.3.* The angles of contact of the Scholium to Lemma XI. All three curves touch the tangent at A, and the shaded slivers are the narrow angles between them. On the circle the subtense, the distance from the tangent measured at D, is proportional to AD² for small AD. On the other two curves it is proportional to AD³ and AD⁴. The ratio of the cubic subtense to the circle's at AD = 0.8, 0.4, 0.2 and 0.1 is 0.64, 0.38, 0.20 and 0.10 (computed). It falls with AD, so the cubic angle is infinitely less than the circle's in the sense of the text: a ratio that vanishes as the two vanish together. The curves *y* = *x*³/2 and *y* = *x*⁴/2 are examples chosen for the drawing.
 
 ### What this lecture does not show
 

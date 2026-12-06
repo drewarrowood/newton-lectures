@@ -40,6 +40,10 @@ Then he answers:
 
 > "But it is plain that the direct and true Method to obtain the Moment or Increment of the Rectangle AB, is to take the Sides as increased by their whole Increments, and so multiply them together, A + a by B + b, the Product whereof AB + aB + bA + ab is the augmented Rectangle; whence if we subduct AB, the Remainder aB + bA + ab will be the true Increment of the Rectangle, exceeding that which was obtained by the former illegitimate and indirect Method by the Quantity ab. … Nor will it avail to say that ab is a Quantity exceeding small: Since we are told that in rebus mathematicis errores quàm minimi non sunt contemnendi." [AN §IX]
 
+![Fig. III.1. The rectangle AB: Newton's symmetric increment and Berkeley's forward increment.](figures/lecture03-fig1.svg)
+
+*Fig. III.1.* The two increments of the rectangle AB. (a) Mine, from Book II, Lemma II: the sides go from A − ½a and B − ½b to A + ½a and B + ½b, and the difference between the outer and inner rectangles is the gnomon *aB* + *bA*, exactly (computed for A = 3, B = 2, a = 0.8, b = 0.6: 7.82 − 4.42 = 3.40). (b) Berkeley's: the sides go from A and B to A + a and B + b, and the gnomon is *aB* + *bA* + *ab* = 3.88. The extra corner *ab* = 0.48 (red) is the term he says the first method leaves out. Both are correct arithmetic. They compare different pairs of rectangles.
+
 Let me be exact about who is right, because both calculations are correct algebra. The symmetric increment, from *A* − ½*a* to *A* + ½*a*, gives *exactly* *aB* + *bA*. The forward increment, from *A* to *A* + *a*, gives *exactly* *aB* + *bA* + *ab*. The house has checked both identities in Lean, and there is nothing to them but `ring`:
 
 ```lean

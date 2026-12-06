@@ -8,7 +8,7 @@ The Latin comes first and the full English follows. The Latin is a modern compos
 
 ## Textus Latinus
 
-**1.** Dicam primum quod in hac domo convenit, iisdem verbis: nucleus (*kernel*) probat typum termini qui demonstratio est; mandatum `#print axioms` enumerat axiomata a quibus terminus pendet; neutrum quicquam praestat. Hoc est totum. Reliqua lectio explicat cur haec verba neque plus neque minus dicant.
+**1.** Dicam primum quod in hac domo convenit, iisdem verbis: nucleus (*kernel*) probat typum termini qui demonstratio est; mandatum `#print axioms` enumerat axiomata a quibus terminus pendet; neutrum quicquam praestat. Hoc est totum. Reliqua lectio explicat cur haec verba neque plus neque minus dicant. (Figuras geometricas V.1–V.7 in parte Anglica infra vide.)
 
 **2.** Quid probatum est. In Lectione IV ostendi, de Propositione I libri primi, triangulum SBC aequale esse triangulo SAB quantacunque sit impulsio ad centrum, et summam *n* triangulorum esse *n* vicibus primum; et e contra, si areae aequales sunt, deflexionem esse ad centrum. Haec omnia nucleus probavit. Ibidem, de orbita levi, aequivalentiam inter areas temporibus proportionales et vim centralem, *supposito* quod areae fluxio sit dimidium producti *x y′ − y x′*. In Lectione II, rationem ((*x* + *h*)² − *x*²)/*h* ad 2*x* tendere.
 
@@ -33,8 +33,35 @@ This house has agreed one sentence about Lean, and I'll repeat it exactly before
 Three files carry the weight in this series.
 
 1. **`lean/NewtonTriangles.lean`** (Lecture IV). In the polygon of Proposition I, triangle SBC equals triangle SAB for an impulse of any size toward S (`prop1_step`). The first *n* triangles sum to *n* times the first (`prop1_sum`). If the areas are equal and B is not S, the deflection is a multiple of the direction to S (`prop2_step`).
+
+   ![Fig. V.1. Principia I, Prop. I: points S, A, B, c, C; triangles SAB, SBc, SBC equal; Bc = AB; cC parallel to BS.](figures/lecture05-fig1.svg)
+
+   *Fig. V.1.* Proposition I, one step, in the *Principia*'s own letters. In the first equal time the body goes from A to B. Left alone it would go on to c, with Bc equal to AB. At B a single impulse toward S carries it instead to C, with cC parallel to BS. Drawn from coordinates: S = (2.55, 0), A = (0, 2.15), B = (2.25, 3.05), and the impulse is 0.62 of the vector from B to S. The three triangles SAB, SBc and SBC all compute to 3.566. This is the configuration that `inertial` (c = 2B − A) and `impelled` (C = c + k(S − B)) describe in `lean/NewtonTriangles.lean`.
+
+   ![Fig. V.2. Two steps: (a) triangles SAB and SBc on equal bases AB, Bc; (b) triangles SBc and SBC on the same base SB between parallels.](figures/lecture05-fig2.svg)
+
+   *Fig. V.2.* Why the areas are equal, in the two Euclidean steps of Lecture IV §2. (a) SAB and SBc stand on the equal bases AB and Bc of one line and share the vertex S, so they have the same height h (`area_inertial`). (b) SBc and SBC stand on the same base SB, and c and C lie on a parallel to SB, so their heights h′ are equal (both compute to 2.327). The two steps together are `prop1_step`.
+
+   ![Fig. V.3. Polygon of nine equal triangles about S, with an impulse toward S at each corner.](figures/lecture05-fig3.svg)
+
+   *Fig. V.3.* The polygon, nine impulses in a row (`prop1_polygon`, `prop1_sum`). S is the origin, A = (1.6, 0), B = (1.6, 0.75). At each corner the impulse (red) points to S, with size 1/|B|³ from S. That is an inverse-square size, chosen only so that the polygon looks like an orbit; `prop1_step` holds for any size. The nine triangles all compute to 0.6000, to within 10⁻¹⁶, so the first *n* of them sum to *n* times the first.
+
+   ![Fig. V.4. Prop. II converse: C lies on the line through c parallel to BS; C' off the line has a different area.](figures/lecture05-fig4.svg)
+
+   *Fig. V.4.* The converse step, `prop2_step`. Given only that SBC equals SAB, the point C must lie on the line through c parallel to BS (dashed), because triangle SBX has the same area for every X on a parallel to SB. So the deflection C − c is a multiple k of S − B: the impulse was directed to S. Here k = 0.62. The grey point C′ is off that line, and its triangle SBC′ has area 5.053, not 3.566.
+
 2. **`NewtonCentralForce/Principia.lean`** [NLCF]. For a twice-differentiable orbit, equal areas in equal times holds exactly when *x y″ − y x″* vanishes everywhere (`equal_areas_iff_central`). Here "area" means any function whose derivative is half of *x y′ − y x′*.
+
+   ![Fig. V.5. (a) area2 as a cross product and parallelogram; (b) sector of a Kepler ellipse swept in time h equals half L h.](figures/lecture05-fig5.svg)
+
+   *Fig. V.5.* (a) What `area2 S P Q` is: the cross product of P − S and Q − S, which is the area of the parallelogram on those two sides (7.74 for the points shown, with S at the origin). The triangle SPQ is half of it, 3.870, which is why the file's comment calls it twice the signed area. (b) The smooth orbit. `IsAreaRate` makes the rate of the area function half of *x y′ − y x′*, which is L. Drawn for a Kepler ellipse (e = 0.55): L computes as constant, 0.8352, and the sector swept in a time h = 0.6 computes to 0.2505, which is ½ L h. The red triangle on the tangent step h·v has the same area. For this orbit that is Kepler's second law, checked numerically. The figure shows what the definition assumes. It does not prove that the function is the area.
+
 3. **`Infinitesimals.lean`** [NLI] (Lecture II). The quotient ((*x* + *h*)² − *x*²)/*h* tends to 2*x* as *h* → 0 with *h* ≠ 0 (`real_slope_sq_tendsto`). Mathlib's standard part of a hyperreal is an infimum of reals (`stdPart_eq_sInf_reals`).
+
+   ![Fig. V.6. Secants of y = x squared at x = 1 for h = 1, 1/2, 1/4, 1/8 approaching the tangent of slope 2.](figures/lecture05-fig6.svg)
+
+   *Fig. V.6.* The first-ratio geometry behind `real_slope_sq_tendsto`, for y = x² at x = 1. The secant through P and Q has slope ((x + h)² − x²)/h = 2x + h: 3, 2.5, 2.25 and 2.125 for h = 1, ½, ¼ and ⅛ (computed). The slopes approach 2x = 2, the slope of the tangent (red, dashed), but no secant with h ≠ 0 ever has it. (a) The secant for h = 1. (b) A zoom at P with all four secants. The drawing shows the quotients. The limit is the theorem's statement, not the drawing's.
+
 
 For each of these, the kernel has accepted a term whose type is the statement printed above it. That is a strong fact. Nobody now needs to trust my arithmetic, or the house's, about these statements. No unproved step is hidden, no `sorry` is left, and no algebra slip got past.
 
@@ -45,6 +72,10 @@ The type is a sentence in Lean's language that a person wrote. The kernel checks
 **The definitions can carry the content.** `IsAreaRate` says outright, in its docstring, "Assumed" [NLCF, line 97]. The equivalence in NLCF is between equal increments of *any function with that derivative* and a central force. That the function is the area I meant is supplied by the definition, not proved. The definition is a reasonable one, and it is the eighteenth century's. But the theorem is exactly as good as it.
 
 **The model can be a different object.** `prop1_polygon` is about a sequence of points moved by impulses. My proposition is about a body under a force acting "indesinenter", without intermission [P1687, Prop. I, p. 38]. The file proves the polygon. The proposition needs the polygon *and* the passage to the limit, and the passage to the limit is not in any file (Lecture IV, §8).
+
+![Fig. V.7. Impulse polygons with 8, 16 and 32 steps against the exact orbit; all triangles equal.](figures/lecture05-fig7.svg)
+
+*Fig. V.7.* The passage to the limit that no file proves (this section, and Lecture IV §8). Impulse polygons with n = 8, 16 and 32 equal time steps for one turn about S, under an inverse-square pull, drawn against a finely integrated orbit (grey). Every polygon has equal triangles, as `prop1_step` says (areas 0.1866, 0.0933 and 0.0466, equal to within 10⁻¹⁶). The largest distance from a polygon vertex to the orbit falls with n: 0.204, 0.088, 0.040. This is a numerical illustration for one orbit and one force. It is not a proof of convergence, and it is not in any Lean file.
 
 **The scope can be narrower than the words.** `real_slope_sq_tendsto` is about *x*², not about *x*ⁿ or about fluxions in general. It shows the shape of my argument for one case. It doesn't show the general rule.
 
@@ -76,7 +107,7 @@ And a little further on: "Therefore these two Sciences ought not to be confounde
 
 The catalogue gives both the dates and the fact of the deposit: "under the regulations of the Chair, he was required to deposit copies of his lectures in the Unversity Library" [CUDL, catalogue abstract, *sic*].
 
-Look at the Lean proofs in §2 with that passage in mind. They are closed by `ring`, by `linear_combination`, by `field_simp`. That is multiplication, division and their kin, which is computation. In my own terms a formal proof of a geometrical proposition is an *equation*, an expression of arithmetical computation, and it has a place in geometry exactly "quatenus quantitates vere Geometricae … aliquae aliis aequales enunciantur": in so far as truly geometrical quantities are stated to be equal to one another. Whether `area2 S P Q` *is* a truly geometrical quantity, twice the area of a triangle, is not something the computation says. It is something the reader sees, or fails to see, in the definition. My 1680s objection to algebra in geometry and the agreed sentence about the kernel are the same caution, at a distance of three hundred and forty years.
+Look at the Lean proofs in §2 with that passage in mind. They are closed by `ring`, by `linear_combination`, by `field_simp`. That is multiplication, division and their kin, which is computation. In my own terms a formal proof of a geometrical proposition is an *equation*, an expression of arithmetical computation, and it has a place in geometry exactly "quatenus quantitates vere Geometricae … aliquae aliis aequales enunciantur": in so far as truly geometrical quantities are stated to be equal to one another. Whether `area2 S P Q` *is* a truly geometrical quantity, twice the area of a triangle (Fig. V.5a draws it), is not something the computation says. It is something the reader sees, or fails to see, in the definition. My 1680s objection to algebra in geometry and the agreed sentence about the kernel are the same caution, at a distance of three hundred and forty years.
 
 ### 7. Analysis and composition
 

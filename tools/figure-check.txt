@@ -1,0 +1,2 @@
+[polygon] S=(0,0), A=(1.6,0), B=(1.6,0.75), impulse k_j = 1/|B_j|^3 toward S; 9 triangles, areas = [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6]; spread 2.2e-16
+[lemma III] widths [0.5, 1.5, 0.8, 1.2, 1.0], sum of differences 4.009387 <= widest base * rise = 5.427292

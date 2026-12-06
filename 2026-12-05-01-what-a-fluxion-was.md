@@ -59,6 +59,10 @@ That is the whole method in its first form, and I won't pretend it is something 
 
 > "Now if we suppose Bβ to be diminished infinitely and to vanish, or o to be nothing, v and y, in that Case will be equal, and the Terms which are multiplied by o will vanish" [AN1745, art. 54, "Preparation for demonstrating the first Rule"; the OCR reads "BB" for Bβ and "©" for o, both restored]
 
+![Fig. I.1. De analysi: base AB = x, ordinate BD = y, area ABD = z, strip BbetadeltaD equal to rectangle BbetaHK = ov.](figures/lecture01-fig1.svg)
+
+*Fig. I.1.* The figure of *De analysi* (art. 54 of the 1745 English): base AB = x, ordinate BD = y, area ABD = z. The base is lengthened by Bβ = o, and the area by the strip BβδD, which is made equal to a rectangle BβHK of height BK = v, so that the strip is *ov*. The letters are as the OCR of the 1745 text prints them, with δ, H and β restored where it garbles them. The curve is an invented example: the strip computes to 1.5764, which is *o* × *v* (with *o* = 1), and *v* lies between BD and βδ. Letting *o* vanish makes *v* equal to *y*, which is the step the text takes.
+
 Look at the order of the suppositions. First *o* is something, since I divide by it. Then *o* is "nothing". The terms that still carry *o* vanish and the result is the ordinate. The answer is right. The rule it proves (the area under *ax^(m/n)* is (*an*/(*m*+*n*))*x*^((*m*+*n*)/*n*)) is right. But the demonstration needs *o* to be two things in one argument, and that is exactly the step Berkeley later attacked. I take that up in Lecture III.
 
 *De analysi* also has a sentence that I should not hide, since it shows how far I was from the purity I later claimed:

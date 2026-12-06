@@ -28,7 +28,15 @@ The effects I offered were the forces of receding from the axis in circular moti
 
 The Latin has the same "(ut ipse expertus sum)" [P1726, p. 10]. At the start the water moves fastest relative to the vessel and its surface is flat. At the end it is at rest relative to the vessel and its surface is concave. So the concavity does not follow the motion relative to the vessel. "And therefore this endeavour does not depend upon any translation of the water in respect of the ambient bodies, nor can true circular motion be defin'd by such translations" [M1729, p. 16].
 
+![Fig. VIII.1. The bucket: flat surface at the start, concave when water and vessel turn together.](figures/lecture08-fig1.svg)
+
+*Fig. VIII.1.* The bucket, as the Scholium describes it (a side view of the vessel, hung by its cord). (a) At first the vessel turns and the water has not yet taken the motion up: the surface is flat, and the water moves most relative to the vessel. (b) At the end the water and the vessel turn together, at rest relative to each other, and the surface is concave. The curve drawn is the parabola that modern hydrostatics gives for a rigid rotation, with the same volume of water in both panels. The Scholium says only that the surface is concave.
+
 The second example is better, because it needs no vessel at all. Two globes joined by a cord turn about their common centre "in vacuo quovis immenso, ubi nihil extaret externum & sensibile quocum globi conferri possent" [P1726, p. 12], in an immense void with nothing external to compare them with. The tension in the cord gives the quantity of the circular motion, and pushes applied to opposite faces give its direction. Rotation is detected from inside, with no reference body.
+
+![Fig. VIII.2. Two globes joined by a cord turning about their common centre.](figures/lecture08-fig2.svg)
+
+*Fig. VIII.2.* The two globes joined by a cord, turning about their common centre C in an otherwise empty space. The velocity of each globe (black) is along its path, and the pull of the cord on it (red) is toward C. That tension is the quantity of the circular motion, and it can be read from the cord alone. The dotted position shows the cord a little later.
 
 Both examples are about rotation, and that matters for everything that follows. Rotation is a change in the direction of motion, so it needs a force. My examples detect forces. They show that *acceleration* has effects that relative position doesn't account for. They say nothing about uniform motion in a straight line.
 
@@ -41,6 +49,10 @@ Here is the corollary I promised:
 > "The motions of bodies included in a given space are the same among themselves, whether that space is at rest, or moves uniformly forwards in a right line without any circular motion." [M1729, Corollary V, p. 30]
 
 with the proof from the Second Law, and then: "A clear proof of which we have from the experiment of a ship; where all motions happen after the same manner, whether the ship is at rest, or is carried uniformly forwards in a right line" [M1729, p. 30].
+
+![Fig. VIII.3. A stone dropped from a masthead, ship at rest and ship in uniform motion.](figures/lecture08-fig3.svg)
+
+*Fig. VIII.3.* Corollary V, with a ship (the ship example is the usual one, drawn here). (a) At rest, a stone dropped from the masthead falls straight down the mast. (b) In uniform motion the stone also moves forward with the ship. Against the ship it still falls straight down the mast (the drawing computes its horizontal offset from the mast as zero at every instant), and against the shore its path is a parabola. Motions inside the ship are the same in (a) and (b). The figure does not show absolute rest or absolute velocity either way.
 
 Put this next to the Scholium. The Scholium defines absolute rest and absolute velocity. Corollary V, proved from my own laws, says that no motion inside a system shows whether the system as a whole is at rest or moving uniformly. So nothing in my mechanics can find absolute rest, or tell absolute velocities apart, if they differ by a uniform motion of the whole. What my laws pick out is not one immovable space. They pick out a family of spaces, each moving uniformly in a straight line relative to the others, in all of which the laws hold alike. The bucket and the globes pick out that family, because rotation relative to any member of it is the same rotation. They don't pick out one member.
 

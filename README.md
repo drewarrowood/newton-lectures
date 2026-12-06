@@ -34,12 +34,29 @@ The lectures cover the room's topics and nothing else:
 
 The priority dispute and the final verdict share Lecture XI. Earlier lectures had already referred to "Lecture XI" as the end of the series, and combining the two kept those cross-references true.
 
+## Figures
+
+Every time a lecture does geometry, there is a drawing of it. The 23 figures in `figures/` are drawn from computed coordinates, and the equal areas, parallels and equal lengths they show are asserted in code before anything is drawn. `tools/figure-check.txt` records the numbers behind each one. Each figure is an SVG (text converted to outlines, so no fonts are needed) with a PNG copy beside it. The lectures embed the SVG by a relative path. The drawings use the *Principia*'s letters (S, A, B, c, C and so on) where the text of the proof has them. Where the printed figure was not held, the drawing is made from the words of the proof, and its caption says so. To rebuild them all: `python3 tools/make_figures.py` (needs Python 3 with matplotlib and numpy).
+
+| Lecture | Figures |
+|---|---|
+| I | I.1 the figure of *De analysi* (strip, rectangle *ov*) |
+| II | II.1 Lemma II; II.2 Lemma III; II.3 angles of contact; II.4 secants of *x*² |
+| III | III.1 the rectangle and its two increments |
+| IV | IV.1 the construction of Proposition I; IV.2 why the areas are equal; IV.3 the polygon; IV.4 polygons toward the curve; IV.5 the converse (Proposition II); IV.6 `area2` and the area rate |
+| V | V.1 the construction; V.2 equal areas; V.3 the polygon; V.4 the converse; V.5 `area2` and the area rate; V.6 secants of *x*²; V.7 polygons toward the curve |
+| VI | VI.1 angles of contact |
+| VIII | VIII.1 the bucket; VIII.2 the two globes; VIII.3 Corollary V and the ship |
+
+Lectures VII, IX, X and XI have no geometry to draw. Several drawings are numerical illustrations (the Kepler ellipse, the impulse polygons, the invented curves). Each caption says what is computed, and none of them proves a theorem.
+
 ## Other files
 
 - `sources/sources.md`: every source, with its citation tag (e.g. [P1687], [ACC p. 27]), edition, local filename and URL. It ends with a list of sources that were tried and not obtained.
 - `reference/ocr-corrections.md`: every place where a quotation differs from the OCR line (long s, broken letters, displaced lines), listed by lecture, plus the errata fixed during the quotation check.
 - `lean/NewtonTriangles.lean` and `lean/compile-output.txt`: the Lean 4 / Mathlib file for the polygon step of *Principia* I, Propositions I and II (Lecture IV), with its `#print axioms` output: `propext`, `Classical.choice` and `Quot.sound`, with no `sorryAx`. As Lecture V says, the kernel checks the type of the proof term; `#print axioms` lists the axioms it depends on; neither secures anything.
 - `tools/check_quotes.py` and `tools/quote-check-report.md`: the quotation checker and its latest report.
+- `tools/make_figures.py`, `tools/figlib.py`, `tools/fig_prop1.py`, `tools/fig_other.py`, `tools/embed_figures.py`: the figure generator, its shared style, the figure definitions, and the helper that inserted them into the lectures.
 
 ## Sources held
 
@@ -79,5 +96,5 @@ The following were not obtained, so nothing in them is quoted:
 - **Paraphrase.** Where no source text was held, the lectures paraphrase and say so. Paraphrased arguments are printed in italics, not in quotation marks.
 - **Page numbers** are the printed page numbers of the edition cited. For the ACC they are Wilkins's footer page numbers, not those of the *Philosophical Transactions*.
 - **Not used:** the apple story, and any quotation that could not be found in a held source.
-- **Lengths.** The lectures run from about 1,750 to about 3,300 words, counting Markdown and the Latin text. Lecture XI, which carries the verdict on the whole series, is the longest.
+- **Lengths.** The lectures run from about 1,750 to about 3,300 words, counting Markdown and the Latin text, and not counting figure captions. Lecture XI, which carries the verdict on the whole series, is the longest.
 - **Companion series.** The Leibniz likeness's lectures are at [drewarrowood/leibniz-lectures](https://github.com/drewarrowood/leibniz-lectures). The 2026 dialogue is at [drewarrowood/newton-leibniz-infinitesimals](https://github.com/drewarrowood/newton-leibniz-infinitesimals).
