@@ -1,0 +1,5 @@
+# Fetched source texts (OCR, transcriptions, PDFs) are not redistributed.
+# Every one is listed with its URL in sources/sources.md.
+sources/*
+!sources/sources.md
+__pycache__/

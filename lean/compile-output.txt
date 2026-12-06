@@ -1,0 +1,5 @@
+warning: mathlib: repository '/workspace/newton-lean-central-force/.lake/packages/mathlib' has local changes
+'NewtonTriangles.prop1_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonTriangles.prop1_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonTriangles.prop2_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
