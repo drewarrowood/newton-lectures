@@ -67,7 +67,7 @@ Berkeley's second argument targets the Introduction to the *Quadrature*, where I
 
 > "In the same time that the Quantity x by flowing becomes x + o, the Quantity xⁿ will become (x + o)ⁿ … Now let those Augments vanish and their ultimate Ratio will be the Ratio of 1 to nxⁿ⁻¹" [QH1710, p. 3; the series in between is omitted]
 
-He first lays down a lemma of logic that I accept without reserve:
+He first lays down a lemma of logic. I accept it only in part. Read strictly, as (S → C) → ¬S → ¬C, it is invalid: denying a supposition does not refute what was derived from it. What holds is narrower: a consequence that rests only on S loses its proof when S is withdrawn, though not necessarily its truth. (Corrected 2026-12-06; Gödel's erratum.)
 
 > "If with a View to demonstrate any Proposition, a certain Point is supposed, by virtue of which certain other Points are attained; and such supposed Point be it self afterwards destroyed or rejected by a contrary Supposition; in that case, all the other Points, attained thereby and consequent thereupon, must also be destroyed and rejected" [AN §XII]
 
